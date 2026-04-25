@@ -1,0 +1,11 @@
+#.env - обязательно, для показа я его закомичу
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.idea/
+.vscode/
+*.log
